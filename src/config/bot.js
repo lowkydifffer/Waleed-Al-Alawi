@@ -23,7 +23,7 @@ export const botConfig = {
     // 5 = Competing
     activities: [
       {
-        name: "Custom Status", // required by Discord API, not shown in the client
+        name: "مرحبا", // required by Discord API, not shown in the client
         state: "Watching Over Gulf Air",     // this is what people actually see
         type: 1,               // Custom
       },
@@ -121,7 +121,7 @@ export const botConfig = {
         ended: "#ED4245",
       },
       ticket: {
-        open: "#57F287",
+        open: "#A18F63",
         claimed: "#FAA61A",
         closed: "#ED4245",
         pending: "#99AAB5",
