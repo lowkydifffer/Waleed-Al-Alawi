@@ -132,7 +132,7 @@ export const botConfig = {
 
       // Ticket priority color mapping.
       priority: {
-        none: "#95A5A6",
+        none: "#A18F63",
         low: "#3498db",
         medium: "#2ecc71",
         high: "#f1c40f",
@@ -449,7 +449,7 @@ export const botConfig = {
   // Set any feature to `false` to disable it globally.
   features: {
     // Core systems.
-    economy: true,
+    economy: false,
     leveling: true,
     moderation: true,
     logging: true,
@@ -458,7 +458,7 @@ export const botConfig = {
     // Community engagement systems.
     tickets: true,
     giveaways: true,
-    birthday: true,
+    birthday: false,
     counter: true,
 
     // Security and self-service systems.
