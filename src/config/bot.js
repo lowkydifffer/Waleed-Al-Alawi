@@ -108,7 +108,7 @@ export const botConfig = {
       gray: "#99AAB5",
 
       // Discord-style palette shortcuts.
-      blurple: "#5865F2",
+      blurple: "#A18F63",
       green: "#57F287",
       yellow: "#FEE75C",
       fuchsia: "#EB459E",
@@ -128,7 +128,7 @@ export const botConfig = {
       },
       economy: "#F1C40F",
       birthday: "#E91E63",
-      moderation: "#9B59B6",
+      moderation: "#A18F63",
 
       // Ticket priority color mapping.
       priority: {
@@ -453,7 +453,7 @@ export const botConfig = {
     leveling: true,
     moderation: true,
     logging: true,
-    welcome: true,
+    welcome: false,
 
     // Community engagement systems.
     tickets: true,
